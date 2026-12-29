@@ -1,5 +1,16 @@
 <div align="center">
-
-<img src="assets/profile.svg" alt="Dhanush Gopi Kavala, Full Stack &amp; GenAI Engineer. Think41 Intern, B.Tech CSE SVEC 2026 (9.04 CGPA). Featured projects: Veda AI Grader, Team Task Manager (TaskFlow), FreshMart, and HOS Route Planner. Portfolio: dhanush-new-portfolio.vercel.app." width="100%" />
-
+  <img src="assets/profile.svg" alt="Dhanush Gopi Kavala — Full Stack & AI Engineer GitHub Profile Dashboard" width="100%" />
+  <p>
+    <a href="https://dhanush-new-portfolio.vercel.app"><strong>Portfolio</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://www.linkedin.com/in/dhanush-gopi-kavala"><strong>LinkedIn</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="mailto:gopidhanush615@gmail.com"><strong>Email</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://leetcode.com/u/Dhanush_Gopi"><strong>LeetCode</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://www.geeksforgeeks.org/profile/gopidhan1xwf"><strong>GeeksforGeeks</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://github.com/dhanushgopi2456"><strong>GitHub</strong></a>
+  </p>
 </div>
