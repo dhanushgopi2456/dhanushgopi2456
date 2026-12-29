@@ -786,8 +786,8 @@
         <line x1="168" y1="864" x2="396" y2="864" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1"/>
 
         <text x="282" y="881" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="8.6" fill="#cbd5e1">Think41 Technologies (Nov–Dec 2026)</text>
-        <text x="282" y="896" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="8.6" fill="#7dd3fc">SVEC &apos;26 (9.04 CGPA) • Bengaluru</text>
-        <text x="282" y="910" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="8.0" fill="#94a3b8">HSR Layout • Open to India / Remote</text>
+        <text x="282" y="896" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="8.6" fill="#7dd3fc">SVEC &apos;26 (9.04 CGPA) • Andhra Pradesh</text>
+        <text x="282" y="910" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="8.0" fill="#94a3b8">Tadepalligudem • Open to India / Remote</text>
 
         <!-- Bottom hardware chip + Animated equalizer / barcode bars -->
         <g stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" fill="none" filter="url(#glowCyanSoft)"><line x1="177.5" y1="925.0" x2="177.5" y2="932.5" /><line x1="177.5" y1="951.5" x2="177.5" y2="959.0" /><line x1="167.0" y1="935.5" x2="174.5" y2="935.5" /><line x1="193.5" y1="935.5" x2="201.0" y2="935.5" /><line x1="184.0" y1="925.0" x2="184.0" y2="932.5" /><line x1="184.0" y1="951.5" x2="184.0" y2="959.0" /><line x1="167.0" y1="942.0" x2="174.5" y2="942.0" /><line x1="193.5" y1="942.0" x2="201.0" y2="942.0" /><line x1="190.5" y1="925.0" x2="190.5" y2="932.5" /><line x1="190.5" y1="951.5" x2="190.5" y2="959.0" /><line x1="167.0" y1="948.5" x2="174.5" y2="948.5" /><line x1="193.5" y1="948.5" x2="201.0" y2="948.5" /><rect x="174.5" y="932.5" width="19.0" height="19.0" rx="3" fill="#07142b" stroke="#22d3ee" stroke-width="1.8"/><rect x="179.6" y="937.6" width="8.8" height="8.8" rx="1.5" fill="#22d3ee" fill-opacity="0.35" stroke="none"/></g>
